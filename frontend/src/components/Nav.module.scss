@@ -1,0 +1,27 @@
+.nav {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-block: 10px;
+  }
+
+  a {
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 500;
+
+    &[aria-current] {
+      color: var(--text);
+    }
+  }
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

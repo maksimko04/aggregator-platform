@@ -1,0 +1,27 @@
+.photo {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  border: 1px dashed var(--border);
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0.9;
+
+  &:has(img) {
+    border-style: solid;
+  }
+
+  &:hover {
+    opacity: 1;
+    border-color: var(--accent);
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
